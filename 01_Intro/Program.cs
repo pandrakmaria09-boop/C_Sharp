@@ -11,6 +11,7 @@ namespace _01_Intro
             Console.WriteLine("Bjarne Stroustrup");
         }
 
+
         static void Task2()
         {
             Console.WriteLine("введіть 5 чисел але кожне з нового рядка ");
