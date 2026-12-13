@@ -1,11 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36119.2 d17.14
+VisualStudioVersion = 17.14.36119.2
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "C_Sharp", "C_Sharp\C_Sharp.csproj", "{8F4C4C87-A9DE-402E-95AC-993ED3A54ED3}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "01_Intro", "01_Intro\01_Intro.csproj", "{6F100C80-4753-4207-B8CA-D3C15D2234B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "02_Arrays", "02_Arrays\02_Arrays.csproj", "{CD7E1A99-5715-4C90-A935-9D7A1A0F1070}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -21,6 +23,10 @@ Global
 		{6F100C80-4753-4207-B8CA-D3C15D2234B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6F100C80-4753-4207-B8CA-D3C15D2234B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6F100C80-4753-4207-B8CA-D3C15D2234B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CD7E1A99-5715-4C90-A935-9D7A1A0F1070}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD7E1A99-5715-4C90-A935-9D7A1A0F1070}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD7E1A99-5715-4C90-A935-9D7A1A0F1070}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD7E1A99-5715-4C90-A935-9D7A1A0F1070}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
