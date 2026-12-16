@@ -11,6 +11,7 @@ namespace _03_String
             Console.OutputEncoding = Encoding.Unicode;
             Console.InputEncoding = Encoding.Unicode; 
 
+
             // Task 1
             Console.Write("рядок: ");
             string text = Console.ReadLine();
