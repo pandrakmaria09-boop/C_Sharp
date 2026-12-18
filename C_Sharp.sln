@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "03_String", "03_String\03_S
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "04_IntroToOOP_", "04_IntroToOOP_\04_IntroToOOP_.csproj", "{F9405A4C-AAC3-4A92-BCD0-49492C92C0C0}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "05_StructClassRefOut", "05_StructClassRefOut\05_StructClassRefOut.csproj", "{C7DC4709-0E00-4C25-8D4C-9EF728400D01}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -39,6 +41,10 @@ Global
 		{F9405A4C-AAC3-4A92-BCD0-49492C92C0C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F9405A4C-AAC3-4A92-BCD0-49492C92C0C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F9405A4C-AAC3-4A92-BCD0-49492C92C0C0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7DC4709-0E00-4C25-8D4C-9EF728400D01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7DC4709-0E00-4C25-8D4C-9EF728400D01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7DC4709-0E00-4C25-8D4C-9EF728400D01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7DC4709-0E00-4C25-8D4C-9EF728400D01}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
