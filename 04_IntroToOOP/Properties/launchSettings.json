@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "04_IntroToOOP": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
